@@ -3,39 +3,33 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 
 import '../resources/assets_manger/assets_manger.dart';
-import '../resources/color_manger/color_manger.dart';
+import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+
 
 class CustomButton extends StatelessWidget {
-  const CustomButton({super.key});
+  const CustomButton({super.key,
+    required this.onPressed,
+  });
+
+  final void Function() onPressed;
+
 
   @override
   Widget build(BuildContext context) {
-    return InkWell(
-      onTap: (){
-
-      },
-      child: Container(
-        padding: REdgeInsets.symmetric(vertical: 16.h),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16.r),
-          color: ColorMangers.white,
-          border: Border.all(color: ColorMangers.blue),
-        ),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            SvgPicture.asset(SvgAssets.googleIcon),
-            SizedBox(width: 8.w),
-            Text(
-              'Sign in with Google',
-              style: TextStyle(
-                fontSize: 16.sp,
-                fontWeight: FontWeight.w500,
-                color: ColorMangers.blue,
-              ),
-            ),
-          ],
-        ),
+    return OutlinedButton(
+      onPressed:onPressed,
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          SvgPicture.asset(SvgAssets.googleIcon),
+          SizedBox(width: 8.w),
+          Text(
+             AppLocalizations.of(context)!.google_sign_in,
+              style: Theme
+                  .of(context)
+                  .textTheme
+                  .bodyMedium),
+        ],
       ),
     );
   }

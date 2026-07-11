@@ -4,20 +4,17 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../resources/color_manger/color_manger.dart';
 
 class CustomElevatedButton extends StatelessWidget {
-  const CustomElevatedButton({super.key, required this.text});
+  const CustomElevatedButton({super.key, required this.text, required this.onPress});
   final String text ;
+  final VoidCallback onPress;
 
   @override
   Widget build(BuildContext context) {
     return ElevatedButton(
-      onPressed: () {},
+      onPressed: onPress,
       child: Text(
         text,
-        style: TextStyle(
-          fontSize: 16.sp,
-          fontWeight: FontWeight.bold,
-          color: ColorMangers.white,
-        ),
+        style: Theme.of(context).textTheme.titleMedium
       ),
     );
   }

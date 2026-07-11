@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
 
 class CustomTextBottom extends StatelessWidget {
-  const CustomTextBottom({super.key, required this.text});
+  const CustomTextBottom({super.key, required this.text, required this.onPress});
 
   final String text;
+  final VoidCallback onPress;
 
   @override
   Widget build(BuildContext context) {
     return TextButton(
-      onPressed: () {},
+      onPressed: onPress,
       child: Text(text),
     );
   }
