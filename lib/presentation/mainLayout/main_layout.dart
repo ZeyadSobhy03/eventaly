@@ -3,12 +3,12 @@ import 'package:eventaly/presentation/mainLayout/tabs/fav/fav.dart';
 import 'package:eventaly/presentation/mainLayout/tabs/home/home.dart';
 import 'package:eventaly/presentation/mainLayout/tabs/map/map.dart';
 import 'package:eventaly/presentation/mainLayout/tabs/profile/profile.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../../core/resources/assets_manger/assets_manger.dart';
 import '../../core/resources/routes/routes_manger.dart';
 import '../create_event/create_event.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 class MainLayout extends StatefulWidget {
   const MainLayout({super.key});

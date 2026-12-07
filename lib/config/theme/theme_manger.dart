@@ -1,5 +1,5 @@
 import 'package:eventaly/core/resources/color_manger/color_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -78,7 +78,7 @@ class ThemeManger {
       ),
 
     ),
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       color: ColorMangers.white,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),
@@ -238,7 +238,7 @@ class ThemeManger {
         color: ColorMangers.white,
       ),
     ),
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       color: ColorMangers.darkBlue,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),

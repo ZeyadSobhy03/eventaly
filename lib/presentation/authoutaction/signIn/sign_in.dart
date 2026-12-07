@@ -5,7 +5,7 @@ import 'package:eventaly/data/Dm/user_dm.dart';
 import 'package:eventaly/data/firebase_services/firebase_services.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:quickalert/models/quickalert_type.dart';
 import 'package:quickalert/widgets/quickalert_dialog.dart';
@@ -14,7 +14,7 @@ import '../../../core/widgets/custom_button.dart';
 import '../../../core/widgets/custom_elevated_button.dart';
 import '../../../core/widgets/custom_text_button.dart';
 import '../../../core/widgets/divider_row.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 
 class SignIn extends StatefulWidget {

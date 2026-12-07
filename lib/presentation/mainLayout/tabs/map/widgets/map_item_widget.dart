@@ -1,7 +1,7 @@
 import 'package:eventaly/core/extension/location_ex.dart';
 import 'package:eventaly/core/resources/color_manger/color_manger.dart';
 import 'package:eventaly/data/Dm/event_Dm.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:provider/provider.dart';
 

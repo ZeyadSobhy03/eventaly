@@ -1,10 +1,10 @@
 import 'package:eventaly/core/extension/localization_extension.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import '../../data/Dm/category_dm.dart';
 import '../resources/color_manger/color_manger.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 class CustomTab extends StatelessWidget {
   final CategoryDM categoryDM;

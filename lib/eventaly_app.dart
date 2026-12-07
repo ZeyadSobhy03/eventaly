@@ -2,10 +2,10 @@ import 'dart:ui';
 
 import 'package:eventaly/config/theme/theme_manger.dart';
 import 'package:eventaly/providers/config_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
 import 'core/resources/routes/routes_manger.dart';
 

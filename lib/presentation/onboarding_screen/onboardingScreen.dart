@@ -1,7 +1,7 @@
 import 'package:eventaly/core/resources/assets_manger/assets_manger.dart';
 import 'package:eventaly/core/resources/color_manger/color_manger.dart';
 import 'package:eventaly/core/resources/routes/routes_manger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:eventaly/presentation/onboarding_screen/onboardingPageModel.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

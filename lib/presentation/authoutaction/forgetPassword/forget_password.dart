@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:eventaly/core/extension/text_ex.dart';
 import 'package:eventaly/core/widgets/custom_text_form_field.dart';
 import 'package:eventaly/core/resources/assets_manger/assets_manger.dart';
 import 'package:eventaly/data/firebase_services/firebase_services.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 class ForgetPassword extends StatelessWidget {
   const ForgetPassword({super.key});

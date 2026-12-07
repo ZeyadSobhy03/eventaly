@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CustomTextBottom extends StatelessWidget {
   const CustomTextBottom({super.key, required this.text, required this.onPress});

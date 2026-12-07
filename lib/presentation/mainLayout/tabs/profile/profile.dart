@@ -3,14 +3,14 @@ import 'package:eventaly/core/resources/routes/routes_manger.dart';
 import 'package:eventaly/data/Dm/user_dm.dart';
 import 'package:eventaly/data/firebase_services/firebase_services.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:provider/provider.dart';
 
 import '../../../../core/resources/assets_manger/assets_manger.dart';
 import '../../../../core/widgets/custom_drop_down_widget.dart';
 import '../../../../core/widgets/custom_elevated_button.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 import '../../../../providers/config_provider.dart';
 

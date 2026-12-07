@@ -1,4 +1,4 @@
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 extension CategoryTranslation on AppLocalizations {
   String getTranslatedCategory(String key) {

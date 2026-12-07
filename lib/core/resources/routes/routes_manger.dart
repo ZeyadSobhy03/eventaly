@@ -2,8 +2,8 @@ import 'package:eventaly/presentation/authoutaction/forgetPassword/forget_passwo
 import 'package:eventaly/presentation/create_event/detail_event.dart';
 import 'package:eventaly/presentation/mainLayout/tabs/fav/fav.dart';
 import 'package:eventaly/presentation/onboarding_screen/pages_onbording.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../data/Dm/event_Dm.dart';
 import '../../../presentation/authoutaction/signIn/sign_in.dart';

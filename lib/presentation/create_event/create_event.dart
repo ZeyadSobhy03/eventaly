@@ -7,7 +7,7 @@ import 'package:eventaly/core/resources/constant_manager.dart';
 import 'package:eventaly/data/Dm/category_dm.dart';
 import 'package:eventaly/data/Dm/event_Dm.dart';
 import 'package:eventaly/data/Dm/user_dm.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:provider/provider.dart';
@@ -17,7 +17,7 @@ import '../../core/widgets/custom_elevated_button.dart';
 import '../../core/widgets/custom_tab_par.dart';
 import '../../core/widgets/custom_text_button.dart';
 import '../../core/widgets/custom_text_form_field.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 import '../../data/firebase_services/firebase_services.dart';
 import '../../providers/config_provider.dart';

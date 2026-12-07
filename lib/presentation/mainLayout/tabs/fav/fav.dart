@@ -3,7 +3,7 @@ import 'package:eventaly/core/widgets/custom_event.dart';
 import 'package:eventaly/core/widgets/custom_text_form_field.dart';
 import 'package:eventaly/data/Dm/event_Dm.dart';
 import 'package:eventaly/data/firebase_services/firebase_services.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Fav extends StatefulWidget {
   Fav({super.key});

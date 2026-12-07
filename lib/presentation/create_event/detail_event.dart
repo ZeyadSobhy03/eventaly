@@ -7,13 +7,13 @@ import 'package:eventaly/data/Dm/user_dm.dart';
 import 'package:eventaly/data/firebase_services/firebase_services.dart';
 import 'package:eventaly/presentation/create_event/provider/widgets/location_address_widget.dart';
 import 'package:eventaly/providers/config_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/resources/color_manger/color_manger.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 
 

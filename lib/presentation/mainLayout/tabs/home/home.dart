@@ -4,12 +4,12 @@ import 'package:eventaly/core/resources/routes/routes_manger.dart';
 import 'package:eventaly/data/Dm/event_Dm.dart';
 import 'package:eventaly/data/Dm/user_dm.dart';
 import 'package:eventaly/data/firebase_services/firebase_services.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../core/resources/constant_manager.dart';
 import '../../../../core/widgets/custom_event.dart';
 import '../../../../core/widgets/custom_tab_par.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:eventaly/l10n/app_localizations.dart';
 
 
 import '../../../../data/Dm/category_dm.dart';

@@ -1,6 +1,6 @@
 import 'package:eventaly/data/Dm/event_Dm.dart';
 import 'package:eventaly/data/firebase_services/firebase_services.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class EventTitleWidget extends StatefulWidget {
   EventTitleWidget({super.key, required this.eventDm, required this.isFavorite});
