@@ -144,35 +144,6 @@ Eventaly is a Flutter app for discovering and organizing events. Browse by categ
 - A Firebase project with Authentication and Cloud Firestore enabled
 - A Google Maps API key for the platforms where maps will be used
 
-### Setup
-
-> [!IMPORTANT]
-> The app will not build until you configure Firebase (step 2), because `lib/firebase_options.dart` is not included.
-
-1. Clone the repository and get the dependencies:
-
-   ```sh
-   git clone <repository-url> eventaly
-   cd eventaly
-   flutter pub get
-   ```
-
-2. Connect the app to your Firebase project. Install the FlutterFire CLI if needed, then run:
-
-   ```sh
-   dart pub global activate flutterfire_cli
-   flutterfire configure
-   ```
-
-   This project imports `lib/firebase_options.dart` from `lib/main.dart`; that generated file is not present in this checkout. Configure Firebase for your target platforms before building. Enable Email/Password and Google sign-in providers in Firebase Authentication, and set up Cloud Firestore.
-
-3. Set a valid, appropriately restricted Google Maps API key for Android in `android/app/src/main/AndroidManifest.xml`. Configure the corresponding Maps SDK credentials for any other target platform you use.
-
-4. Start the app on a configured device or emulator:
-
-   ```sh
-   flutter run
-   ```
 
 ## Project layout
 
